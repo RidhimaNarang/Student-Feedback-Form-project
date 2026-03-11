@@ -1,16 +1,110 @@
-# React + Vite
+# Student Feedback Form (React + Vite + Material UI)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
 
-Currently, two official plugins are available:
+This project is a **Student Feedback Form** developed using **React with Vite and Material UI**.
+The form collects feedback from students and performs basic validation before submission.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* Material UI
+* JavaScript
+* HTML
+* CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+
+* User-friendly interface built with **Material UI**
+* Input fields for **Name, Email, and Feedback**
+* Form validation implemented
+
+### Validation Rules
+
+* **Name** field is required
+* **Email** must follow a valid format ([example@email.com](mailto:example@email.com))
+* **Feedback** must contain **at least 15 characters**
+
+---
+
+## 📁 Project Structure
+
+```
+Student-Feedback-Form-project
+│
+├── public
+│
+├── src
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── App.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation and Setup
+
+Clone the repository:
+
+```
+git clone https://github.com/RidhimaNarang/Student-Feedback-Form-project.git
+```
+
+Move into the project folder:
+
+```
+cd Student-Feedback-Form-project
+```
+
+Install dependencies:
+
+```
+npm install
+```
+
+Run the development server:
+
+```
+npm run dev
+```
+
+Open the application in your browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🎓 Purpose of the Project
+
+This project was created as part of an **MST practical assignment** to demonstrate:
+
+* React component structure
+* Form handling in React
+* State management using `useState`
+* Input validation
+* UI development using Material UI
+
+---
+
+## 👩‍💻 Author
+
+**Ridhima Narang**
+B.E CSE (Big Data Analytics)
+
+---
+
+## 📄 License
+
+This project is created for **educational purposes**.
